@@ -5,4 +5,4 @@ I'm learning and using new tools, including Photoshop, After Effect, Media Encod
 
 Here's my first one:
 
-![preview](Wallpaper/Mon3tr%20wallpaper.png)
+![preview](preview/preview1.png)
